@@ -2,8 +2,8 @@ Welcome to the jcodec wiki!
 
 # Picture range
 
-why did you decide to do -128..+127 instead of 0..255?
-do all of the color transforms support -128..+127?
+Why did you decide to do `-128..+127` instead of `0..255`?
+Do all of the color transforms support `-128..+127`?
 
 @svitvitskiy
-The range -128 to 127 was chosen because it is a native range for the byte type. Alternatively standard range of 0..256 could be used but this creates a necessity to use &0xff all the time in the code. All the transforms that used to be called *8Bit support this range in a form of adjusted clipping ranges. All the arithmetics is the same regardless of the actual range. The range conversion happens only when the final platform-specific image gets extracted (i.e. BufferedImage or Bitmap) if ever.
+The range `-128..127` was chosen because it is a native range for the byte type. Alternatively standard range of `0..255` could be used but this creates a necessity to use `&0xff` all the time in the code. All the transforms that used to be called `*8Bit` support this range in a form of adjusted clipping ranges. All the arithmetics is the same regardless of the actual range. The range conversion happens only when the final platform-specific image gets extracted (i.e. BufferedImage or Bitmap) if ever.
