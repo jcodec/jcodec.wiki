@@ -4,12 +4,12 @@ Welcome to the jcodec wiki!
 
 Decode all frames from a file
 ```
-        File file = new File("video.mp4");
-        FrameGrab grab = FrameGrab.createFrameGrab(NIOUtils.readableChannel(file));
-        Picture picture;
-        while (null != (picture = grab.getNativeFrame())) {
-            System.out.println(picture.getWidth() + "x" + picture.getHeight() + " " + picture.getColor());
-        }
+File file = new File("/Users/zhukov/Downloads/2017_0810_194020_023.MOV");
+FrameGrab grab = FrameGrab.createFrameGrab(NIOUtils.readableChannel(file));
+Picture picture;
+while (null != (picture = grab.getNativeFrame())) {
+    System.out.println(picture.getWidth() + "x" + picture.getHeight() + " " + picture.getColor());
+}
 ```
 
 # Picture range
