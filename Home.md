@@ -1,5 +1,17 @@
 Welcome to the jcodec wiki!
 
+# Basic `FrameGrab` usage
+
+Decode all frames from a file
+```
+        File file = new File("video.mp4");
+        FrameGrab grab = FrameGrab.createFrameGrab(NIOUtils.readableChannel(file));
+        Picture picture;
+        while (null != (picture = grab.getNativeFrame())) {
+            System.out.println(picture.getWidth() + "x" + picture.getHeight() + " " + picture.getColor());
+        }
+```
+
 # Picture range
 
 Why did you decide to do `-128..+127` instead of `0..255`?
