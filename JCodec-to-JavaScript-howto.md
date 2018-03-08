@@ -51,3 +51,22 @@ https://youtu.be/52fTrsVxPyE
 # sh stjs/mktest.sh > decodertest.js
 # node decodertest.js
 ```
+
+## DONE
+
+you should see something like this:
+
+```
+warming up 28/30
+warming up 29/30
+warming up 30/30
+benchmarking 1/15
+797 fps
+benchmarking 2/15
+788 fps
+benchmarking 3/15
+777 fps
+```
+
+CONGRATS you are running jcodec in javascript mode!
+🎂 
