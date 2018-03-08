@@ -34,8 +34,20 @@ Be prepared it's an involved process.
 # git checkout stjs5
 ```  
 
-4. modify jcodec code 
+4. modify jcodec and jslang code 
 ```
 # cd jcodec
 # node stjs/hack.js
+# cd jslang
+# node jcodec/hack.js
+```
+
+5. use eclipse to fix jslang and jcodec
+https://youtu.be/52fTrsVxPyE
+
+6. run decoder test
+```
+# cd jcodec
+# sh stjs/mktest.sh > decodertest.js
+# node decodertest.js
 ```
