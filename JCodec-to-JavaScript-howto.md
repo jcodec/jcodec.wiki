@@ -1,0 +1,20 @@
+You can compile and run jcodec in javascript environments.
+Be prepared it's an involved process.
+
+## Requirements
+
+1. You need custom stjs with primitives and arrays support https://github.com/zhuker/st-js/tree/typed-arrays#notes-on-primitivesarrays-support
+2. jslang - stjs version of java standard library classes https://github.com/zhuker/jslang/tree/node-jslang
+3. node 9+ (i test on node 9)
+4. java 8
+5. maven 3+
+
+## howto
+
+1. compile stjs with typed arrays support
+```
+# git clone https://github.com/zhuker/st-js.git
+# cd st-js
+# git checkout typed-arrays
+# env JAVA8_HOME=`jrunscript -e 'java.lang.System.out.println(java.lang.System.getProperty("java.home"));' | sed 's/jre$//' ` mvn clean install
+```
