@@ -18,3 +18,24 @@ Be prepared it's an involved process.
 # git checkout typed-arrays
 # env JAVA8_HOME=`jrunscript -e 'java.lang.System.out.println(java.lang.System.getProperty("java.home"));' | sed 's/jre$//' ` mvn clean install
 ```
+
+
+2. checkout jslang `node-jslang` branch
+```
+# git clone https://github.com/zhuker/jslang.git
+# cd jslang
+# git checkout node-jslang
+```
+
+3. checkout jcodec stjs5 branch
+```
+# git clone https://github.com/jcodec/jcodec.git
+# cd jcodec
+# git checkout stjs5
+```  
+
+4. modify jcodec code 
+```
+# cd jcodec
+# node stjs/hack.js
+```
