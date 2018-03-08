@@ -44,7 +44,7 @@ Be prepared it's an involved process.
 
 5. use eclipse to fix jslang and jcodec
 [![howto compile jcodec to javascript
-](http://img.youtube.com/vi/52fTrsVxPyE/0.jpg)](http://www.youtube.com/watch?v=52fTrsVxPyE "howto compile jcodec to javascript
+](http://img.youtube.com/vi/HOjSHKHFlZw/0.jpg)](http://www.youtube.com/watch?v=HOjSHKHFlZw "howto compile jcodec to javascript
 ")
 
 6. run decoder test
