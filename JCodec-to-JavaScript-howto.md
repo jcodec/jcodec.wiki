@@ -1,9 +1,11 @@
 You can compile and run jcodec in javascript environments.
 Be prepared it's an involved process.
 
+this page is proof concept for in-browser decode http://jcodec.org/jsdemo/
+
 ## Requirements
 
-1. You need custom stjs with primitives and arrays support https://github.com/zhuker/st-js/tree/typed-arrays#notes-on-primitivesarrays-support
+1. You need stjs 3.5.0 with primitives and arrays support https://github.com/st-js/st-js/releases/tag/stjs-3.5.0
 2. jslang - stjs version of java standard library classes https://github.com/zhuker/jslang/tree/node-jslang
 3. node 9+ (i test on node 9)
 4. java 8
